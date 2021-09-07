@@ -10,3 +10,6 @@ I write various types of documentation.
 How-To|Article|Step by step approach for major functions|
 Troubleshooters|Article|Allows to address specific issues|
 Release Notes|Tabulated data|Gives details of bugs and features|
+
+
+![Reaching for goal](https://github.com/AparajitaBR/Write-ups/blob/main/Goal%20achieving.png)
