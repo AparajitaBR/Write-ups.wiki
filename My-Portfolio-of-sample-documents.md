@@ -13,3 +13,5 @@ Release Notes|Tabulated data|Gives details of bugs and features|
 
 
 ![Reaching for goal](https://github.com/AparajitaBR/Write-ups/blob/main/Goal%20achieving.png)
+
+[aparajitabasuroy@gmail.com](mailto:aparajitabasuroy@gmail.com)
