@@ -4,3 +4,9 @@ Welcome to the Write-ups wiki! This is where I will put up my work to share with
 
 ## Types of documents
 I write various types of documentation.
+
+|Name|Class|Attribute|
+---|---|---|
+How-To|Article|Step by step approach for major functions|
+Troubleshooters|Article|Allows to address specific issues|
+Release Notes|Tabulated data|Gives details of bugs and features|
