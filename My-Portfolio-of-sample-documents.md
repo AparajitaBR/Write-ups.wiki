@@ -20,8 +20,8 @@ Release Notes|Tabulated data|Gives details of bugs and features|
 ![Reaching for goal](https://github.com/AparajitaBR/Write-ups/blob/main/Goal%20achieving.png)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=bHl2hPk2vPo&list=LL&index=48">
-        
+      <a href="https://www.youtube.com/watch?v=bHl2hPk2vPo&list=LL&index=48"/a>
+      
       </a>
 </div>
 
