@@ -1,5 +1,6 @@
 # Table of Contents
-[1st Header](#Description-for-page)
+[Description](#Description-for-page)
+[Types of documents](#Types-of-documents)
 
 # Description for page
 
