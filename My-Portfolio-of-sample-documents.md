@@ -21,7 +21,7 @@ Release Notes|Tabulated data|Gives details of bugs and features|
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=bHl2hPk2vPo&list=LL&index=48">
-         <img src="https://img.youtube.com/bHl2hPk2vPo&list=LL&index=48" style="width:100%;">
+        
       </a>
 </div>
 
