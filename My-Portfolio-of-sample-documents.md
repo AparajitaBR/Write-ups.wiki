@@ -1,6 +1,7 @@
 # Table of Contents
-[Description](#Description-for-page)
-[Types of documents](#Types-of-documents)
+1. [Description](#Description-for-page)
+2. [Types of documents](#Types-of-documents)
+
 
 # Description for page
 
